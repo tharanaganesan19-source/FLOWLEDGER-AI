@@ -1068,7 +1068,6 @@ import time
 time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
-!nl -ba app.py | sed -n '35,100p'
 
 !pip install -q deep-translator
 
