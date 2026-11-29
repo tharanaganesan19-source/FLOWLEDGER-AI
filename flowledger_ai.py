@@ -20,8 +20,6 @@ print("Development: Started Successfully!")
 
 print("\nWelcome to FLOWLEDGER AI!")
 
-!pip install streamlit pandas numpy openpyxl pdfplumber pytesseract pillow plotly
-
 import streamlit
 import pandas as pd
 import numpy as np
