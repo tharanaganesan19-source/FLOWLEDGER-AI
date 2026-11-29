@@ -1058,7 +1058,7 @@ print(output.eval_js("google.colab.kernel.proxyPort(8501)"))
 
 
 
-!pkill -f "streamlit run app.py" || true
+
 
 !streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.enableCORS false --server.enableXsrfProtection false --server.headless true > /content/streamlit.log 2>&1 &
 
