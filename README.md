@@ -92,9 +92,9 @@ streamlit run flowledger_ai.py
 
 ## 👩‍💻 Developer
 
-**Vandhana Ganesan**
+**Tharana Ganesan**
 
-Computer Science Engineering
+Data Scientist
 
 ## 📜 License
 
