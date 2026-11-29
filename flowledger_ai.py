@@ -1056,7 +1056,7 @@ else:
 from google.colab import output
 print(output.eval_js("google.colab.kernel.proxyPort(8501)"))
 
-!tail -n 40 /content/streamlit.log
+
 
 !pkill -f "streamlit run app.py" || true
 
