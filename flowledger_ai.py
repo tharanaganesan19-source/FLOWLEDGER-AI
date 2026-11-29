@@ -1069,7 +1069,7 @@ time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
 
-!pip install -q streamlit-mic-recorder SpeechRecognition gTTS
+
 
 !pkill -f "streamlit run app.py" || true
 
