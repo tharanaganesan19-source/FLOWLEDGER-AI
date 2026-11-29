@@ -5,3 +5,4 @@ SpeechRecognition
 gTTS
 Pillow
 openpyxl
+plotly
