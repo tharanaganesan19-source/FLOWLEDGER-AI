@@ -1054,7 +1054,7 @@ else:
 
 
 
-!nl -ba app.py | sed -n '250,275p'
+
 
 !nl -ba app.py | sed -n '1,35p'
 
