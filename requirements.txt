@@ -1,8 +1,0 @@
-streamlit
-pandas
-streamlit-mic-recorder
-SpeechRecognition
-gTTS
-Pillow
-openpyxl
-plotly
