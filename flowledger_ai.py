@@ -1051,7 +1051,7 @@ if "flowledger_ai_multilingual.py" in uploaded:
 else:
     print("Please upload flowledger_ai_multilingual.py")
 
-!pip install -q SpeechRecognition
+
 
 !tail -n 50 /content/streamlit.log
 
