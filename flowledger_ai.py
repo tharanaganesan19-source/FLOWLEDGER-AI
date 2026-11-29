@@ -1073,4 +1073,3 @@ print(url)
 
 
 
-!pip show streamlit-mic-recorder
