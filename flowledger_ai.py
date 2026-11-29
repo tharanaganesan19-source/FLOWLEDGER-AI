@@ -567,7 +567,7 @@ print(url)
 # st.sidebar.divider()
 # st.sidebar.caption("FLOWLEDGER AI | Hackathon Edition")
 
-!cat /content/streamlit.log
+
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
