@@ -31,7 +31,6 @@ print("Ready to build our application!")
 
 # Start FLOWLEDGER AI web application
 
-!streamlit run app.py --server.port 8501 --server.headless true > /content/streamlit.log 2>&1 &
 
 import time
 time.sleep(5)
