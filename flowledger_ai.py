@@ -20,6 +20,8 @@ print("Development: Started Successfully!")
 
 print("\nWelcome to FLOWLEDGER AI!")
 
+!pip install streamlit pandas numpy openpyxl pdfplumber pytesseract pillow plotly
+
 import streamlit
 import pandas as pd
 import numpy as np
@@ -31,6 +33,7 @@ print("Ready to build our application!")
 
 # Start FLOWLEDGER AI web application
 
+!streamlit run app.py --server.port 8501 --server.headless true > /content/streamlit.log 2>&1 &
 
 import time
 time.sleep(5)
@@ -567,7 +570,7 @@ print(url)
 # st.sidebar.divider()
 # st.sidebar.caption("FLOWLEDGER AI | Hackathon Edition")
 
-
+!cat /content/streamlit.log
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
@@ -1051,16 +1054,28 @@ if "flowledger_ai_multilingual.py" in uploaded:
 else:
     print("Please upload flowledger_ai_multilingual.py")
 
+!pip install -q SpeechRecognition
 
+!tail -n 50 /content/streamlit.log
+
+!nl -ba app.py | sed -n '250,275p'
+
+!nl -ba app.py | sed -n '1,35p'
+
+!python -m py_compile app.py
+
+!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 > /content/streamlit.log 2>&1 &
+
+!cat /content/streamlit.log
 
 from google.colab import output
 print(output.eval_js("google.colab.kernel.proxyPort(8501)"))
 
+!tail -n 40 /content/streamlit.log
 
+!pkill -f "streamlit run app.py" || true
 
-
-
-
+!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.enableCORS false --server.enableXsrfProtection false --server.headless true > /content/streamlit.log 2>&1 &
 
 from google.colab import output
 import time
@@ -1069,7 +1084,22 @@ time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
 
+!pip install -q streamlit-mic-recorder SpeechRecognition gTTS
 
+!pkill -f "streamlit run app.py" || true
 
+!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.enableCORS false --server.enableXsrfProtection false --server.headless true > /content/streamlit.log 2>&1 &
 
+!nl -ba app.py | sed -n '35,100p'
 
+!pip install -q deep-translator
+
+st.audio_input("Record your voice")
+
+!grep -n -E "audio_input|speech_to_text|Voice input|assistant_reply" app.py
+
+!grep -n -A 20 -B 10 "speech_to_text\|audio_input\|Voice input" app.py
+
+!grep -n -A 25 -B 10 "speech_to_text\|audio_input" app.py
+
+!pip show streamlit-mic-recorder

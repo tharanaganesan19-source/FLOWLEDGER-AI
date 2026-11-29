@@ -1,0 +1,6 @@
+streamlit
+pandas
+pdfplumber
+deep-translator
+streamlit-mic-recorder
+gTTS
