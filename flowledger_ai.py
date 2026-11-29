@@ -1056,7 +1056,7 @@ else:
 
 
 
-!nl -ba app.py | sed -n '1,35p'
+
 
 !python -m py_compile app.py
 
