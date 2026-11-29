@@ -1069,7 +1069,7 @@ time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
 
-\st.audio_input("Record your voice")
+
 
 
 
