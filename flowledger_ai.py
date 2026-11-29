@@ -1051,17 +1051,6 @@ if "flowledger_ai_multilingual.py" in uploaded:
 else:
     print("Please upload flowledger_ai_multilingual.py")
 
-
-
-
-
-
-
-
-
-
-!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 > /content/streamlit.log 2>&1 &
-
 !cat /content/streamlit.log
 
 from google.colab import output
