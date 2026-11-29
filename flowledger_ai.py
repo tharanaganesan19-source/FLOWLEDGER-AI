@@ -1053,7 +1053,6 @@ else:
 
 
 
-!tail -n 50 /content/streamlit.log
 
 !nl -ba app.py | sed -n '250,275p'
 
