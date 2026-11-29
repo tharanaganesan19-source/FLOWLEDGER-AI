@@ -1069,8 +1069,6 @@ time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
 
-!pip install -q deep-translator
-
 st.audio_input("Record your voice")
 
 !grep -n -E "audio_input|speech_to_text|Voice input|assistant_reply" app.py
