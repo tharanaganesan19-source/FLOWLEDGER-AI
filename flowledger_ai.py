@@ -1068,13 +1068,6 @@ import time
 time.sleep(5)
 url = output.eval_js("google.colab.kernel.proxyPort(8501)")
 print(url)
-
-
-
-
-
-!streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.enableCORS false --server.enableXsrfProtection false --server.headless true > /content/streamlit.log 2>&1 &
-
 !nl -ba app.py | sed -n '35,100p'
 
 !pip install -q deep-translator
