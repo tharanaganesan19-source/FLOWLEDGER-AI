@@ -1058,7 +1058,7 @@ else:
 
 
 
-!python -m py_compile app.py
+
 
 !streamlit run app.py --server.port 8501 --server.address 0.0.0.0 > /content/streamlit.log 2>&1 &
 
