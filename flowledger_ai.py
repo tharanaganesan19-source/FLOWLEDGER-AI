@@ -1051,7 +1051,7 @@ if "flowledger_ai_multilingual.py" in uploaded:
 else:
     print("Please upload flowledger_ai_multilingual.py")
 
-!cat /content/streamlit.log
+
 
 from google.colab import output
 print(output.eval_js("google.colab.kernel.proxyPort(8501)"))
