@@ -1071,10 +1071,6 @@ print(url)
 
 st.audio_input("Record your voice")
 
-
-
-!grep -n -A 20 -B 10 "speech_to_text\|audio_input\|Voice input" app.py
-
 !grep -n -A 25 -B 10 "speech_to_text\|audio_input" app.py
 
 !pip show streamlit-mic-recorder
